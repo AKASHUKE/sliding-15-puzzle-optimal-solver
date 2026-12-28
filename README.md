@@ -31,8 +31,12 @@ smallest `f = g + h` that overshot it, so no optimal depth is ever skipped.
 
 ## Run
 
+The entrypoint is `main.py` (pure Python standard library, no third-party
+dependencies); `main.ts` is an equivalent TypeScript implementation of the
+same IDA\* solver with identical I/O, kept for reference.
+
 ```sh
-printf '2 3 7 4\n1 5 0 8\n9 6 10 12\n13 14 11 15\n' | node main.ts
+printf '2 3 7 4\n1 5 0 8\n9 6 10 12\n13 14 11 15\n' | python3 main.py
 # 9
 ```
 
